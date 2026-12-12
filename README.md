@@ -250,6 +250,7 @@ Want to contribute to grow/improve this? PRs welcome!
 - [Scaling DevTools](https://podcast.bitreach.io/)
 - [Marketing Jobs in OSS Startups](https://www.ossjobs.dev/?category=Marketing)
 - [Marketing Jobs in Dev Tooling Companies](https://devtooljobs.com/marketing)
+- [Connect Saved Posts to Claude & ChatGPT via Remote MCP](https://alfredplease.app/guides/connect-saved-posts-to-claude-and-chatgpt-mcp) - Practical setup guide and open no-login library for feeding saved social research and transcripts into Claude, ChatGPT, Claude Code, and Codex via OAuth 2.1 Remote MCP.
 
 
 # Influencers and Educators
