@@ -179,6 +179,7 @@ Want to contribute to grow/improve this? PRs welcome!
 - [Let's Discuss Developer Relations with Colby and Angie](https://www.youtube.com/watch?v=_q_bWATVJTg)
 - [Online communities at every stage of the startup journey](https://gummysearch.com/insights/online-communities/)
 - [How to build a developer community: a step-by-step guide‍](https://www.crowd.dev/post/how-to-build-a-developer-community-a-step-by-step-guide-2022)
+- [Warmgraph: an open-source playbook for problem-first engagement in developer communities](https://github.com/psinglap/warmgraph)
 
 
 # Design Inspiration
