@@ -245,6 +245,7 @@ Want to contribute to grow/improve this? PRs welcome!
 - [Sendgrid's State of the Marketer-Developer Relationship, 2019](https://sendgrid.com/resource/state-of-the-marketer-developer-relationship-in-2019/)
 - [The Case for ‘Developer Experience’](https://future.a16z.com/the-case-for-developer-experience/)
 - [How to Market to Developers with Paid Marketing](https://www.moesif.com/blog/developer-marketing/paid-ads/Best-Practices-for-Paid-Marketing-To-Developers/)
+- [LinkedIn ad formats across 1,251 ads from 96 developer tools advertisers](https://maestrogtm.com/linkedin-ad-format-study/developer-tools/)
 - [The API Landscape](https://apilandscape.platformable.com/)
 - [Blogging For Devs](https://bloggingfordevs.com/)
 - [Scaling DevTools](https://podcast.bitreach.io/)
