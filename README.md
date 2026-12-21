@@ -250,7 +250,7 @@ Want to contribute to grow/improve this? PRs welcome!
 - [Scaling DevTools](https://podcast.bitreach.io/)
 - [Marketing Jobs in OSS Startups](https://www.ossjobs.dev/?category=Marketing)
 - [Marketing Jobs in Dev Tooling Companies](https://devtooljobs.com/marketing)
-
+- [traxy](https://traxy.ai/) - AI GTM engine for B2B teams that finds qualified B2B leads from LinkedIn engagement signals and connects to AI agents via [MCP](https://github.com/traxy-ai/traxy-plugin)
 
 # Influencers and Educators
 
